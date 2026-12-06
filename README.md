@@ -1,6 +1,10 @@
 # Local agentic coding stack
 
+![80 billion parameters, one GPU, zero API token fees: local AI coding on an RTX 4090](illustrations/zero-api-fees-local-ai-power.png)
+
 Run **Qwen3-Coder-Next 80B** on a single RTX 4090 and use it as the model behind **Claude Code**.
+
+📖 **Read the story on LinkedIn:** [Beyond Token Costs: Running an 80B AI Coding Model on a Single RTX 4090](https://www.linkedin.com/pulse/beyond-token-costs-running-80b-ai-coding-model-single-karel-becerra-rvwee/)
 
 ![Architecture diagram: Claude Code to LiteLLM to llama.cpp with CUDA to RTX 4090 and Ryzen 7950X](illustrations/05-architecture.png)
 
@@ -21,6 +25,9 @@ The 80B weights take 46.2 GiB, so they do not fit in 24 GB of VRAM. llama.cpp ke
 - [Benchmarks](#benchmarks)
 - [Troubleshooting](#troubleshooting)
 - [Limitations](#limitations)
+- [Articles](#articles)
+
+Using a Mac as the client and Ubuntu as the server? The [scripts guide](scripts/README.md) shows what to run on each machine.
 
 ## Requirements
 
@@ -262,6 +269,8 @@ The launcher only affects that session. Your normal `claude` command is unchange
 
 ### Connect from another computer
 
+For a full MacBook Pro and Ubuntu server walkthrough, see the [scripts guide](scripts/README.md).
+
 Keep LiteLLM private and open an SSH tunnel from your laptop:
 
 ```bash
@@ -415,7 +424,7 @@ docker logs --tail 50 litellm
 ├── benchmarks/      Measured results (CSV)
 ├── config/          LiteLLM config and environment template
 ├── illustrations/   Charts and diagrams
-└── scripts/
+└── scripts/         See scripts/README.md for a guide to each one
     ├── build.sh         Build llama.cpp
     ├── start.sh         Start the model server
     ├── stop.sh          Stop the model server
@@ -425,8 +434,14 @@ docker logs --tail 50 litellm
 
 ## Articles
 
-1. [I ran an 80B coding model on a single RTX 4090. Here's what I learned.](articles/article-1.md)
-2. [Build your own local AI coding agent with Claude Code, llama.cpp and LiteLLM](articles/article-2.md)
+[![80 billion parameters, one GPU, zero API token fees: 60.19 tokens/s peak generation and a 256K context window on an RTX 4090](illustrations/80B-coding-model-one-gpu.png)](https://www.linkedin.com/pulse/beyond-token-costs-running-80b-ai-coding-model-single-karel-becerra-rvwee/)
+
+The 60.19 tokens/s peak was measured at short context. At 256K, generation runs at 36.98 tokens/s.
+
+| Part | On LinkedIn | In this repository |
+| --- | --- | --- |
+| 1 | [Beyond Token Costs: Running an 80B AI Coding Model on a Single RTX 4090](https://www.linkedin.com/pulse/beyond-token-costs-running-80b-ai-coding-model-single-karel-becerra-rvwee/) | [I ran an 80B coding model on a single RTX 4090. Here's what I learned.](articles/article-1.md) |
+| 2 | — | [Build your own local AI coding agent with Claude Code, llama.cpp and LiteLLM](articles/article-2.md) |
 
 ## License
 
