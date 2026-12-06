@@ -1,0 +1,7 @@
+engine/
+models/
+.env
+*.log
+*.pid
+*.gguf
+__pycache__/
