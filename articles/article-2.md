@@ -1,6 +1,6 @@
 # Build your own local AI coding agent with Claude Code, llama.cpp and LiteLLM
 
-In [Part 1](article-1.md), I shared how my RTX 4090 workstation ran Qwen3-Coder-Next 80B at nearly 37 tokens/s with 256K context. Now let's look at the engineering behind the experiment — and how to build a reusable local coding stack.
+In [Part 1](https://www.linkedin.com/pulse/beyond-token-costs-running-80b-ai-coding-model-single-karel-becerra-rvwee/), I shared how my RTX 4090 workstation ran Qwen3-Coder-Next 80B at nearly 37 tokens/s with 256K context. Now let's look at the engineering behind the experiment — and how to build a reusable local coding stack.
 
 ![Architecture diagram: Claude Code to LiteLLM to llama.cpp with CUDA to RTX 4090 and Ryzen 7950X](../illustrations/05-architecture.png)
 
