@@ -1,4 +1,6 @@
-# I asked Claude Opus and my local Qwen to build the same website. Here's what I got.
+# One Real Website, $3.65 vs. $0 in API Costs: Claude Opus and Local Qwen at Work
+
+> I asked Claude Opus and my local Qwen to build the same website. Here's what I got.
 
 In [Part 1](https://www.linkedin.com/pulse/beyond-token-costs-running-80b-ai-coding-model-single-karel-becerra-rvwee/), I ran an 80B coding model on my own workstation. In [Part 2](https://www.linkedin.com/pulse/build-your-own-local-ai-coding-agent-claude-code-llamacpp-becerra-t0epe/), I connected it to Claude Code.
 
