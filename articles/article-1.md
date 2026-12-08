@@ -52,7 +52,7 @@ The benchmark results are synthetic, use different offloading settings at differ
 
 Next, I want to measure real TypeScript tasks, tool-call reliability and cache reuse. The metric I ultimately care about is reliable software delivered, not just tokens per second.
 
-In [Part 2](article-2.md), I'll share the [scripts](https://github.com/karelbecerra/local-agentic-coding-stack) and architecture so you can reproduce the setup.
+In [Part 2](https://www.linkedin.com/pulse/build-your-own-local-ai-coding-agent-claude-code-llamacpp-becerra-t0epe/), I'll share the [GitHub](https://github.com/karelbecerra/local-agentic-coding-stack) and architecture so you can reproduce the setup.
 
 What trade-offs have you encountered running coding models locally?
 
